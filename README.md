@@ -37,11 +37,3 @@ This repository is both a learning tracker and a knowledge base. The goal is not
 Strengthen programming fundamentals, deepen C#/.NET understanding, learn Java through backend development, and build system design and DevOps skills.
 
 See [Current Focus](./learning-roadmap/current-focus.md) to choose the next piece of work.
-
-## Suggested practice projects
-
-- Appointment & Queue Management API (Java)
-- Serve Sync (React/TypeScript and backend)
-- Focused exercises for algorithms, concurrency, databases and infrastructure
-
-Projects are where you apply knowledge; this repository is where you document the underlying concepts and decisions.
