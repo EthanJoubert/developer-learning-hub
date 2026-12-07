@@ -58,4 +58,14 @@ Use this as a self-assessment, not a scorecard. Update a skill only when you hav
 | Observability |  |  |
 | Infrastructure as Code |  |  |
 
+## Security
+| Skill | Level (0–4) | Evidence / next action |
+|---|---:|---|
+| Security fundamentals |  |  |
+| OWASP Top 10 |  |  |
+| API security |  |  |
+| Threat modelling |  |  |
+| Secure code review |  |  |
+| Dependency, secret and static analysis tooling |  |  |
+
 Review monthly and add links to commits, pull requests, projects or notes as evidence.
