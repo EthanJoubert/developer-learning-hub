@@ -12,6 +12,7 @@ This repository is both a learning tracker and a knowledge base. The goal is not
 | [Languages](./02-languages/) | C#, Java, TypeScript and language internals |
 | [Backend Engineering](./03-backend-engineering/) | APIs, databases, authentication, testing and [system design](./03-backend-engineering/system-design/) |
 | [DevOps & Cloud](./04-devops-cloud/) | Linux, Docker, CI/CD, cloud platforms and observability |
+| [Security](./05-security/) | Secure coding, OWASP Top 10, API security, threat modelling and security tooling |
 | [Learning Roadmap](./learning-roadmap/) | Current focus, skills matrix, completed topics and learning log |
 
 ## How to use this repository
