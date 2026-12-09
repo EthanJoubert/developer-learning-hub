@@ -27,4 +27,8 @@ Questions to ask of every change before merging. Start by answering them yoursel
 - [ ] Are new dependencies maintained, necessary and free of known vulnerabilities?
 - [ ] Are security headers, CORS and cookie flags set deliberately?
 
+## Practice
+- [Review Drills](./review-drills/): graded rounds of finding problems in working code, with answer keys
+- [Data Pass Method](./review-drills/data-pass-method.md): how to trace data through code before reading the logic
+
 Reference: [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) and [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) for a fuller checklist.
